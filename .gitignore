@@ -1,0 +1,13 @@
+my_env/
+.venv/
+__pycache__/
+*.pyc
+*.mp4
+*.zip
+*.jpg
+*.png
+output/
+images and videos/
+runs/
+sample_data/
+*.pt
